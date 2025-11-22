@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Report</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Monthly Report (Text)</h2>
+
+<form method="POST">
+    <label>Enter Month:</label>
+    <input type="number" name="month" required>
+
+    <label>Enter Year:</label>
+    <input type="number" name="year" required>
+
+    <button type="submit">Generate Report</button>
+</form>
+
+{% if report %}
+<h3 style="color:green;">{{ report }}</h3>
+{% endif %}
+
+</body>
+</html>
